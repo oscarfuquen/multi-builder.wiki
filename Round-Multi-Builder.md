@@ -41,11 +41,13 @@ From the above call, for each main event, get the following details
 2.	Default to Head to Head subevent for all main events
 3.	Within a main event, have a left arrow to flip to Line Bet, have a right arrow to flip to Total Score bet (OR PUT IT ON ROTATION PREFERRED)
 4.	When Line is displayed, 
+
     a.	left arrow is greyed out
 
     b.	click on right arrow displays Head to Head
 
 5.	When Head to Head is displayed
+
     a.	Right arrow is greyed out
 
     b.	Click on left arrow displays Head to Head
@@ -68,10 +70,15 @@ From the above call, for each main event, get the following details
             4.	if errors, display error for user to correct
 
         ii.	When the Confirm button is clicked
-1.	Sell and display success message
-2.	Display error message if any and revert Confirm button to Quick Bet
-b.	Or, redirect url, similar to espn 
-i.	ubet.com/sports/bet-offer?WinPrice=2&Offers[0].SubEventId=2254966&Offers[0].OfferId=239849&Offers[1].SubEventId=2148158&Offers[1].OfferId=492527&...&Offers[N].SubEventId=999999&Offers[N].OfferId=99999
+
+            1.	Sell and display success message
+
+            2.	Display error message if any and revert Confirm button to Quick Bet
+
+    b.	Or, redirect url, similar to espn 
+
+        i.	ubet.com/sports/bet-offer?WinPrice=2&Offers[0].SubEventId=2254966&Offers[0].OfferId=239849&Offers[1].SubEventId=2148158&Offers[1].OfferId=492527&...&Offers[N].SubEventId=999999&Offers[N].OfferId=99999
+
 
 ## Display Component Footer
 
@@ -79,8 +86,6 @@ i.	ubet.com/sports/bet-offer?WinPrice=2&Offers[0].SubEventId=2254966&Offers[0].O
 2.	Number of legs selects, default to 0 Legs and increment/decrement as and when selections/unselections are made
 3.	Bet Amount field, default to $0, increment/decrement as and when selections/unselections are made
 4.	Stake Amount, default to $0.00, calculate as and when selections/unselections are made
-
-
 
 
 ## Do Not Display:
@@ -91,8 +96,11 @@ i.	ubet.com/sports/bet-offer?WinPrice=2&Offers[0].SubEventId=2254966&Offers[0].O
 
 ## Polling:
 1.	Component should poll for meeting data, similar to on load and update 
-a.	Status
-b.	Odds
-2.	During auto refresh
-a.	Previous selections should be preserved
 
+    a.	Status
+
+    b.	Odds
+
+2.	During auto refresh
+
+    a.	Previous selections should be preserved
