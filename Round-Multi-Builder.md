@@ -1,13 +1,12 @@
 # ROUND MULTI
 
 ## Data Sourcing
-Assumption is we know the meeting id by searching for meeting name starts with (NRL Round)
-If multiple meetings are found (which is possible in production), then ascending sort by meeting id and take the first one, which will be round in progress or to commence
+Assumption is we know the meeting id by searching for meeting name starts with (NRL Round).If multiple meetings are found (which is possible in production), then ascending sort by meeting id and take the first one, which will be round in progress or to commence
 
-###To get the meeting ID: 
+## To get the meeting ID: 
 https://api.ubet.com/sales/vmax/web/data/sports/
  
-###To get the main events and head to head sub events:
+### To get the main events and head to head sub events:
 https://api.ubet.com/sales/vmax/web/data/sports/meeting/{meetingID}
 From the above call, for each main event, get the following details
 1.	Main Event
@@ -31,7 +30,7 @@ c.	Get the offer status
  
 5.	Make a main event call, to get all the subevents and offers for each sub event. https://api.ubet.com/sales/vmax/web/data/sports/mainevent/690340 
 
-**Component Display and behaviour
+## Component Display and behaviour
 
 1.	Main events for a selected meeting is displayed in chronological order
 2.	Default to Head to Head subevent for all main events
@@ -60,7 +59,7 @@ ii.	When the Confirm button is clicked
 b.	Or, redirect url, similar to espn 
 i.	ubet.com/sports/bet-offer?WinPrice=2&Offers[0].SubEventId=2254966&Offers[0].OfferId=239849&Offers[1].SubEventId=2148158&Offers[1].OfferId=492527&...&Offers[N].SubEventId=999999&Offers[N].OfferId=99999
 
-**Display Component Footer
+## Display Component Footer
 
 1.	Display Login if not logged in, other wise display “Quick bet ready” icon
 2.	Number of legs selects, default to 0 Legs and increment/decrement as and when selections/unselections are made
@@ -70,13 +69,13 @@ i.	ubet.com/sports/bet-offer?WinPrice=2&Offers[0].SubEventId=2254966&Offers[0].O
 
 
 
-**Do Not Display:
+## Do Not Display:
 1.	Main event, if the start time is in the past
 2.	Sub event, if all offers are closed
 3.	Offer, if the offer status is refunded
 4.	Component itself (or display a placeholder message), when there are <=1 main events in a meeting
 
-**Polling:
+## Polling:
 1.	Component should poll for meeting data, similar to on load and update 
 a.	Status
 b.	Odds
